@@ -28,7 +28,7 @@ Over 2022 to 2025 the dashboard shows about **288K injuries** and **25K deaths**
 
 ## Data
 
-- **Source:** official statistics from the Central Agency for Public Mobilization and Statistics (**CAPMAS**): accident reports for 2022 to 2025, plus population data and ambulance coverage by governorate.
+- **Source:** official statistics from the Central Agency for Public Mobilization and Statistics (**CAPMAS**): accident reports for 2022 to 2025 and population data. The model also includes ambulance coverage by governorate.
 - The raw files are PDFs published by CAPMAS and are not included here because of their size. [`data/DIRTY_Data.xlsx`](data/DIRTY_Data.xlsx) is the raw extract before cleaning and [`data/Cleaning_Data_and_Excel_Dashboard.xlsx`](data/Cleaning_Data_and_Excel_Dashboard.xlsx) is the cleaned workbook with the Excel dashboard.
 
 ## Workflow
